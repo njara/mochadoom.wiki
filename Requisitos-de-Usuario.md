@@ -18,6 +18,48 @@ Estabilidad: Intransable.
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
 Tipo:  
-Tipo de usuario asociado: Usuario de la aplicación. 
+Tipo de usuario asociado: Usuario de la aplicación.  
 
-   
+<h2>RU003-Zombie Verde</h2>  
+
+Descripción: Zombie Verde lento que envenena levemente.
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo:  
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU004-Zombie Rojo</h2>  
+
+Descripción: Zombie Rojo rápido que envenena moderadamente.
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo:  
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU005-Zombie Gris</h2>  
+
+Descripción: Zombie Gris inmóvil que daña altamente también envenena.
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo:  
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU005-Zombie Negro</h2>  
+
+Descripción: Zombie Negro con movimiento normal. Daño letal.
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo:  
+Tipo de usuario asociado: Usuario de la aplicación.  
