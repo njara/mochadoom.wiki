@@ -207,3 +207,26 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU019-Cheatcodes</h2>  
+
+Descripción: Capacidad para Cheatcodes (ej. cabiar enemigos a zombies,
+correr indefinidamente, últimas armas, etc).    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU020-Opción ver mapa</h2>  
+
+Descripción: Posibilidad de ver mapa aparte (mediante cheatcode)    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
