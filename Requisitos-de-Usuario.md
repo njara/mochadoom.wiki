@@ -88,3 +88,16 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Restriccion.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU009-Reaparición de los Zombies</h2>  
+
+Descripción: La probabilidad de resucitar como zombie varía según la
+dificultad del juego, pero se cumple que los verdes son los 
+más probables, pero el color varía.  
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Restriccion.   
+Tipo de usuario asociado: Usuario de la aplicación. 
