@@ -124,9 +124,46 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU012-Atracción Zombies</h2>  
+<h2>RU012-Ruidos y explosiones</h2>  
 
 Descripción: Los zombies son atraídos por ruidos y explosiones/luces.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU013-Atraccion Zombie-Jugador y Zombie-Enemigo</h2>  
+
+Descripción: Los zombies son atraídos por el jugador (al verlo) y por los
+enemigos que no son zombies ya.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU014-Número de Zombies</h2>  
+
+Descripción: En cada nivel hay una cantidad de zombies por defecto la cual
+depende del nivel de dificultad.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU015-Horde Mode</h2>  
+
+Descripción: En el nivel de dificultad "horde mode" hay suficientes zombies
+como para verse atacado al menos por 5 recién al comienzo
+del juego.    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
