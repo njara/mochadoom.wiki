@@ -17,7 +17,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU003-Zombie Verde</h2>  
@@ -28,7 +28,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.  
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU004-Zombie Rojo</h2>  
@@ -39,7 +39,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU005-Zombie Gris</h2>  
@@ -50,7 +50,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU006-Zombie Negro</h2>  
@@ -61,7 +61,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU007-Antidoto</h2>  
@@ -72,7 +72,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Funcional. 
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU008-Apariencia Zombie</h2>  
@@ -84,5 +84,5 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Restriccion. 
+Tipo: Restriccion.   
 Tipo de usuario asociado: Usuario de la aplicación.  
