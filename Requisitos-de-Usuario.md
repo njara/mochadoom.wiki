@@ -1,4 +1,4 @@
-<h1>RU001-Enemigo</h1>  
+<h2>RU001-Enemigo</h2>  
 
 Descripción: Enemigos se convierten en zombies. Zombies no resucitan.  
 Fuente: Profesor.
