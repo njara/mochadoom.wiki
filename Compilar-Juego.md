@@ -15,7 +15,7 @@ Luego de clonar el proyecto desde GitHub, veremos los pasos para compilarlo y ej
 -Click derecho en pom.xml
 - Seleccionar Run as> Maven Build...
 - En la ventana emergente en la opcion Goals: colocar "verify" sin las comillas y presionar Run
-- Esto genera un .jar en el directorio "target" llamado mochadoom-1.6.1-SNAPSHOT.jar 
+- Esto genera un .jar en el directorio "target" llamado mochadoom-1.6.1-SNAPSHOT.jar (Para acceder al directorio, click derecho en el proyecto>Show in>System Explorer).
 - Este jar se debe copiar en la ruta: .../src/main/config/
 - Luego abrir una consola en dicho directorio y ejecutar el comando: java -jar mochadoom-1.6.1-SNAPSHOT.jar
 
