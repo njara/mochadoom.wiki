@@ -81,7 +81,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Descripción: El zombie tiene la misma aparencia que el jugador original
 pero el color varía.  
-Fuente: Profesor.
+Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
@@ -94,10 +94,21 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Descripción: La probabilidad de resucitar como zombie varía según la
 dificultad del juego, pero se cumple que los verdes son los 
 más probables, pero el color varía.  
-Fuente: Profesor.
+Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
 Tipo: Restriccion.   
-Tipo de usuario asociado: Usuario de la aplicación. 
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU010-Daño del Zombie</h2>  
+
+Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Restriccion.   
+Tipo de usuario asociado: Usuario de la aplicación.  
