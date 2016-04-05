@@ -6,7 +6,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional.  
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU002-Tipos Zombie</h2>  
@@ -17,7 +17,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU003-Zombie Verde</h2>  
@@ -28,7 +28,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU004-Zombie Rojo</h2>  
@@ -39,7 +39,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU005-Zombie Gris</h2>  
@@ -50,10 +50,10 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU005-Zombie Negro</h2>  
+<h2>RU006-Zombie Negro</h2>  
 
 Descripción: Zombie Negro con movimiento normal. Daño letal.
 Fuente: Profesor.
@@ -61,10 +61,10 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU005-Antidoto</h2>  
+<h2>RU007-Antidoto</h2>  
 
 Descripción: El envenenamiento no se cura hasta encontrar un medikit.
 Fuente: Profesor.
@@ -72,5 +72,17 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo:  
+Tipo: Funcional. 
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU008-Apariencia Zombie</h2>  
+
+Descripción: El zombie tiene la misma aparencia que el jugador original
+pero el color varía.  
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Restriccion. 
 Tipo de usuario asociado: Usuario de la aplicación.  
