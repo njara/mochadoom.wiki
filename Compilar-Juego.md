@@ -1,6 +1,20 @@
-Primero importar el proyecto desde GitHub en eclipse como proyecto general de GitHub. Y luego reabrir eclipse si falla, ya que, el proyecto si se descarga. XD
+Primero importar el proyecto en eclipse:
+- import...
+- Git>Projects from Git, presionamos Next
+- Clone URI, presionamos Next
+- en URI: copiamos la url; https://github.com/njara/mochadoom.git,
+- en Authentication, poner user y password de su cuenta de GitHub, presionamos Next.
+- luego de la carga aparece master en la pantalla, presionamos Next.
+- Luego, presionamos Next otra vez.
+- Tras la descarga de los archivos, se debe seleccionar la opción "Import as general project" y presionamos Next.
+- Luego dejamos el nombre por default "mochadoom" y presionamos Finish.
+- Congratulations ya importaste el proyecto desde GitHub.
 
-- Luego compilar con Maven y en goals: verify.
+Luego de clonar el proyecto desde GitHub, veremos los pasos para compilarlo y ejecutarlo.
+
+-Click derecho en pom.xml
+- Seleccionar Run as> Maven Build...
+- En la ventana emergente en la opcion Goals: colocar "verify" sin las comillas y presionar Run
 - Esto genera un .jar en el directorio "target" llamado mochadoom-1.6.1-SNAPSHOT.jar 
 - Este jar se debe copiar en la ruta: .../src/main/config/
 - Luego abrir una consola en dicho directorio y ejecutar el comando: java -jar mochadoom-1.6.1-SNAPSHOT.jar
