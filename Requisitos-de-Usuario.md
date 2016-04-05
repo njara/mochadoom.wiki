@@ -1,6 +1,8 @@
 <h2>RU001-Enemigo</h2>  
 
-Descripción: Enemigos se convierten en zombies. Zombies no resucitan.  
+Descripción: Enemigos se convierten en zombies después de un tiempo.
+Zombies no resucitan. El tiempo depende la dificultad y 
+probando el juego se irá viendo que queda mejor.     
 Fuente: Profesor.
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
