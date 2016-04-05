@@ -66,7 +66,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU007-Antidoto</h2>  
+<h2>RU007-Antídoto</h2>  
 
 Descripción: El envenenamiento no se cura hasta encontrar un medikit.
 Fuente: Profesor.
@@ -105,6 +105,28 @@ Tipo de usuario asociado: Usuario de la aplicación.
 <h2>RU010-Daño del Zombie</h2>  
 
 Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU011-Inmunidad Ácido</h2>  
+
+Descripción: El zombie no sufre daño en ríos de ácido.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU012-Atracción Zombies</h2>  
+
+Descripción: Los zombies son atraídos por ruidos y explosiones/luces.    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
