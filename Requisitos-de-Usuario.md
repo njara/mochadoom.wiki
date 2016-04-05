@@ -162,8 +162,44 @@ Tipo de usuario asociado: Usuario de la aplicación.
 <h2>RU015-Horde Mode</h2>  
 
 Descripción: En el nivel de dificultad "horde mode" hay suficientes zombies
-como para verse atacado al menos por 5 recién al comienzo
+como para verse atacado al menos por 5 recién al comienzo.
 del juego.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU016-Aguante del Jugador</h2>  
+
+Descripción: Posibilidad de correr por tiempo limitado.
+del juego.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU017-Estado de cansancio</h2>  
+
+Descripción: Luego de correr, se cansa (camina lentamente y no se 
+puede correr hasta que termine cansancio)
+del juego.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU018-Estado de cansancio según dificultad</h2>  
+
+Descripción: El tiempo del cansancio varia según dificultad.    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
