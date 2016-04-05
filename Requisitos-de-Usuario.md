@@ -63,3 +63,14 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo:  
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU005-Antidoto</h2>  
+
+Descripción: El envenenamiento no se cura hasta encontrar un medikit.
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo:  
+Tipo de usuario asociado: Usuario de la aplicación.  
