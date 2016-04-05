@@ -1,4 +1,4 @@
-Primero importar el proyecto desde GitHub en eclipse como proyecto general de GitHub.
+Primero importar el proyecto desde GitHub en eclipse como proyecto general de GitHub. Y luego reabrir eclipse si falla, ya que, el proyecto si se descarga. XD
 
 - Luego compilar con Maven y en goals: verify.
 - Esto genera un archivo llamado mochadoom-1.6.1-SNAPSHOT.jar 
