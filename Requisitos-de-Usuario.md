@@ -99,7 +99,7 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Restriccion.   
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 <h2>RU010-Daño del Zombie</h2>  
@@ -110,5 +110,5 @@ Prioridad: Crítica.
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
-Tipo: Restriccion.   
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
