@@ -7,3 +7,5 @@ Luego de hacer cambios en tu proyecto(Branch).
 - Luego aparecen los resultados y presionamos OK.
 
 Congratulations hiciste tu primer Commit.
+
+By Njara and Pgomez.
