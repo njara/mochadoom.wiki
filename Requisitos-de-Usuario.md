@@ -289,4 +289,59 @@ Estabilidad: Intransable.
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
 Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU026-Modo alternarivo: Shotgun</h2>  
+
+Descripción: Municiones más poderosas con efecto de zona. Posee retroceso (Recoil) y necesita más recargas.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.
+
+<h2>RU027-Modo alternativo: Machine Gun</h2>  
+
+Descripción: Dispara con mucha frecuencia, pero se sobrecalienta. Después de un tiempo el sobrecalentamiento daña al jugador.  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.
+
+<h2>RU028-Modo alternativo: Rocket Launcher</h2>  
+
+Descripción: Acumula cohetes (máximo 6). Luego pueden lanzarse todos juntos.  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.
+
+<h2>RU029-Modo alternativo: Plasma Gun</h2>  
+
+Descripción: Probabilidad de prender a enemigos y que se dañen continuamente (sprite de plasma se queda con ellos). Pequeña probabilidad de prender a quienes estén cerca de uno ya prendido (incluso a jugador)  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU030-Modo alternativo: BGF</h2>  
+
+Descripción: Usas todas las municiones de una vez en todas las direcciones. Dañas al jugador.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
