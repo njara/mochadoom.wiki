@@ -230,3 +230,28 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU021-Cheatcode ver zombies y su
+tipo en el mapa</h2> 
+
+Descripción: Posibilidad de ver zombies y
+su tipo en el mapa (mediante cheatcode)    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU022 modo berserk</h2>  
+
+Descripción: Inmunidad a los daños.  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
