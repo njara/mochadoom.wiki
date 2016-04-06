@@ -244,7 +244,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU022 modo berserk</h2>  
+<h2>RU022-modo berserk</h2>  
 
 Descripción: Inmunidad a los daños.  
 Fuente: Profesor.  
@@ -255,3 +255,38 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+<h2>RU023-Uso alternativo en armas</h2>  
+
+Descripción: Las armas deben tener un modo de uso alternativo que se
+activa al presionar una tecla específica.  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+<h2>RU024-Modo alternativo: Fist and chainsaw</h2>  
+
+Descripción: Golpear a la cabeza, menor 
+velocidas, pero mucho mayor el daño producido.    
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.
+
+<h2>RU025-Modo alternativo: Pistol</h2>  
+
+Descripción: Tirar bengalas que atraen a 
+los zombies.  
+Fuente: Profesor.  
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación.
