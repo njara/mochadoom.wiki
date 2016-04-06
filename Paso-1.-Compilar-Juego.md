@@ -22,4 +22,5 @@ Luego de clonar el proyecto desde GitHub, veremos los pasos para compilarlo y ej
 Notas:
       En el directorio de config, existe un archivo llamado default.cfg, en el cual se pueden modificar algunas configuración como por ejemplo abrir el juego en pantalla completa, para ello, cambie el valor de "fullscreen" a "true".
 
+By Njara and PGomez
 05/04/2016
