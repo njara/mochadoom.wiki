@@ -212,8 +212,8 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Descripción: Capacidad para Cheatcodes.    
 Fuente: Profesor.  
-Prioridad: Crítica.  
-Estabilidad: Intransable.  
+Prioridad: Deseable.  
+Estabilidad: Transable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
 Tipo: Funcional.   
