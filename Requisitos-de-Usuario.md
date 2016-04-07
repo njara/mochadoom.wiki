@@ -210,8 +210,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 <h2>RU019-Cheatcodes</h2>  
 
-Descripción: Capacidad para Cheatcodes (ej. cabiar enemigos a zombies,
-correr indefinidamente, últimas armas, etc).    
+Descripción: Capacidad para Cheatcodes.    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
