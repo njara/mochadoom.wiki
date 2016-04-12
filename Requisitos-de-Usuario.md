@@ -37,6 +37,19 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+<h2>RU003-Probabilidad de cada tipo de zombie</h2>  
+
+Descripción: La probabilidad de resucitar como un tipo determinado de  
+zombie varia de mayor a menor probabilidad en el siguiente   
+orden: verde, rojo, gris y negro.  
+Fuente: Profesor.
+Prioridad: Crítica.  
+Estabilidad: Intransable.  
+Fecha Actualización: 3/31/2016 13:22:00.  
+Incremento: 0.  
+Tipo: Funcional.   
+Tipo de usuario asociado: Usuario de la aplicación. 
+
 <h2>RU007-Antídoto</h2>  
 
 Descripción: El envenenamiento no se cura hasta encontrar un medikit.
