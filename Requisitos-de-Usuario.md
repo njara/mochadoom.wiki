@@ -135,11 +135,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU015-Horde Mode</h2>  
+<h2>RU011-Horde Mode</h2>  
 
 Descripción: En el nivel de dificultad "horde mode" hay suficientes zombies
-como para verse atacado al menos por 5 recién al comienzo.
-del juego.    
+como para verse atacado al menos por 5 recién al comienzo del juego.      
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -148,10 +147,13 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU016-Aguante del Jugador</h2>  
+<h2>RU012-Aguante del Jugador</h2>  
 
-Descripción: Posibilidad de correr por tiempo limitado.
-del juego.    
+Descripción: El jugador puede correr por un tiempo limitado, luego de ese  
+tiempo se cansa (camina lentamente y no puede correr durante  
+ un tiempo). El tiempo que puede correr y el tiempo que el   
+jugador permanece cansado depende de la dificultad en la que   
+se está jugando.  
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
