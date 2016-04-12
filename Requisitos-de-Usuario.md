@@ -50,9 +50,13 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación. 
 
-<h2>RU007-Antídoto</h2>  
+<h2>RU004-Antídoto</h2>  
 
-Descripción: El envenenamiento no se cura hasta encontrar un medikit.
+Descripción: El envenenamiento se cura solo encontrando un medikit, pero no  
+todos los medikits sirven para todos los tipos de envenenamiento.   
+Para el veneno del zombie verde sirve cualquier medikit, para el del  
+ zombie rojo sirve un medikit mediano o grande, y para el del   
+zombie gris solo sirve el medikit grande.  
 Fuente: Profesor.
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
