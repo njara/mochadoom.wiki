@@ -1,8 +1,10 @@
 <h2>RU001-Enemigo</h2>  
 
-Descripción: Enemigos se convierten en zombies después de un tiempo.
-Zombies no resucitan. El tiempo depende la dificultad y 
-probando el juego se irá viendo que queda mejor.     
+Descripción: El jugador y los monstruos se convierten en zombies  
+trancurrido un tiempo después de morir. El tiempo varía según  
+la dificultad seleccionada en el juego.  
+La probabilidad de resucitar como un determinado tipo de   
+zombie varía también según la dificultad seleccionada.  
 Fuente: Profesor.
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -13,8 +15,21 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 <h2>RU002-Tipos Zombie</h2>  
 
-Descripción: Deben haber tipos de zombies.
-Fuente: Profesor.
+Descripción: Deben haber 4 tipos de zombies:  
+- Zombie Verde: Se mueve lento (más lento que el jugador). Si el  
+el jugador o monstruo es dañado por este zombie, es envenenado  
+ y el veneno produce daño leve periódicamente   
+(qué tan rápido se verá a medida que se desarrolla el software).  
+- Zombie Rojo: Se mueve rápido (más rápido que el jugador). Si el  
+jugador o monstruo es dañado por este zombie, es envenenado  
+ y el veneno produce daño moderado periódicamente.  
+- Zombie Gris: No se mueve. Si el jugador o un monstruo es  
+ dañado por este zombie, es envenedado y el veneno produce  
+ daño periodicamente (más alto al producido por el veneno del   
+Zombie Rojo).  
+- Zombie Negro: Se mueve a la misma velocidad del jugador. Si  
+el jugador o un monstruo es dañado por este zombie, muere.  
+Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
