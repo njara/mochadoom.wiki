@@ -65,10 +65,11 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU008-Apariencia Zombie</h2>  
+<h2>RU005-Apariencia Zombie</h2>  
 
-Descripción: El zombie tiene la misma aparencia que el jugador original
-pero el color varía.  
+Descripción: Loss zombies tienen la misma aparencia que el monstruo/jugador  
+original pero su color varía dependiendo el tipo de zombie que sea.  
+pero el color varía.    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
