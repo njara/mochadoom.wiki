@@ -111,7 +111,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU013-Atraccion Zombie-Jugador y Zombie-Enemigo</h2>  
+<h2>RU009-Atraccion Zombie-Jugador y Zombie-Enemigo</h2>  
 
 Descripción: Los zombies son atraídos por el jugador (al verlo) y por los
 enemigos que no son zombies ya.    
@@ -123,7 +123,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU014-Número de Zombies</h2>  
+<h2>RU010-Número de Zombies</h2>  
 
 Descripción: En cada nivel hay una cantidad de zombies por defecto la cual
 depende del nivel de dificultad.    
