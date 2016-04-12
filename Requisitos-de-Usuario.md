@@ -1,10 +1,10 @@
 <h2>RU001-Enemigo</h2>  
 
-Descripción: El jugador y los monstruos se convierten en zombies  
-trancurrido un tiempo después de morir. El tiempo varía según  
-la dificultad seleccionada en el juego.  
-La probabilidad de resucitar como un determinado tipo de   
-zombie varía también según la dificultad seleccionada.  
+Descripción: El jugador y los monstruos se convierten en zombies 
+trancurrido un tiempo después de morir. El tiempo varía según
+la dificultad seleccionada en el juego.
+La probabilidad de resucitar como un determinado tipo de 
+zombie varía también según la dificultad seleccionada. 
 Fuente: Profesor.
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -78,20 +78,7 @@ Incremento: 0.
 Tipo: Restriccion.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU009-Reaparición de los Zombies</h2>  
-
-Descripción: La probabilidad de resucitar como zombie varía según la
-dificultad del juego, pero se cumple que los verdes son los 
-más probables, pero el color varía.  
-Fuente: Profesor.  
-Prioridad: Crítica.  
-Estabilidad: Intransable.  
-Fecha Actualización: 3/31/2016 13:22:00.  
-Incremento: 0.  
-Tipo: Funcional.   
-Tipo de usuario asociado: Usuario de la aplicación.  
-
-<h2>RU010-Daño del Zombie</h2>  
+<h2>RU006-Daño del Zombie</h2>  
 
 Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
 Fuente: Profesor.  
@@ -102,7 +89,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU011-Inmunidad Ácido</h2>  
+<h2>RU007-Inmunidad Ácido</h2>  
 
 Descripción: El zombie no sufre daño en ríos de ácido.    
 Fuente: Profesor.  
@@ -113,7 +100,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU012-Ruidos y explosiones</h2>  
+<h2>RU008-Ruidos y explosiones</h2>  
 
 Descripción: Los zombies son atraídos por ruidos y explosiones/luces.    
 Fuente: Profesor.  
