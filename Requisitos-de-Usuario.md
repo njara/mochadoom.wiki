@@ -186,11 +186,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU021-Cheatcode ver zombies y su
-tipo en el mapa</h2> 
+<h2>RU015 - Cheatcode ver zombies y su tipo en el mapa</h2> 
 
 Descripción: Posibilidad de ver zombies y
-su tipo en el mapa (mediante cheatcode)    
+su tipo en el mapa (mediante cheatcode).    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -199,7 +198,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU022-modo berserk</h2>  
+<h2>RU016 - Modo berserk</h2>  
 
 Descripción: Inmunidad a los daños.  
 Fuente: Profesor.  
@@ -210,7 +209,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU023-Uso alternativo en armas</h2>  
+<h2>RU017 - Uso alternativo en armas</h2>  
 
 Descripción: Las armas deben tener un modo de uso alternativo que se
 activa al presionar una tecla específica.  
@@ -222,10 +221,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU024-Modo alternativo: Fist and chainsaw</h2>  
+<h2>RU018-Modo alternativo: Fist and chainsaw</h2>  
 
-Descripción: Golpear a la cabeza, menor 
-velocidas, pero mucho mayor el daño producido.    
+Descripción: Golpea a la cabeza. Es más lento pero mucho más daño.   
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -234,10 +232,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU025-Modo alternativo: Pistol</h2>  
+<h2>RU019-Modo alternativo: Pistol</h2>  
 
-Descripción: Tirar bengalas que atraen a 
-los zombies.  
+Descripción: Disparar bengalas (flares) que atraen a los zombies. Disparo más 
+lento que la pistola normal.   
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -246,7 +244,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU026-Modo alternarivo: Shotgun</h2>  
+<h2>RU020-Modo alternarivo: Shotgun</h2>  
 
 Descripción: Municiones más poderosas con efecto de zona. Posee retroceso (Recoil) y necesita más recargas.    
 Fuente: Profesor.  
@@ -257,7 +255,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU027-Modo alternativo: Machine Gun</h2>  
+<h2>RU021-Modo alternativo: Machine Gun</h2>  
 
 Descripción: Dispara con mucha frecuencia, pero se sobrecalienta. Después de un tiempo el sobrecalentamiento daña al jugador.  
 Fuente: Profesor.  
@@ -268,7 +266,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU028-Modo alternativo: Rocket Launcher</h2>  
+<h2>RU022-Modo alternativo: Rocket Launcher</h2>  
 
 Descripción: Acumula cohetes (máximo 6). Luego pueden lanzarse todos juntos.  
 Fuente: Profesor.  
@@ -279,7 +277,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU029-Modo alternativo: Plasma Gun</h2>  
+<h2>RU023-Modo alternativo: Plasma Gun</h2>  
 
 Descripción: Probabilidad de prender a enemigos y que se dañen continuamente (sprite de plasma se queda con ellos). Pequeña probabilidad de prender a quienes estén cerca de uno ya prendido (incluso a jugador)  
 Fuente: Profesor.  
@@ -290,7 +288,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU030-Modo alternativo: BGF</h2>  
+<h2>RU024-Modo alternativo: BGF</h2>  
 
 Descripción: Usas todas las municiones de una vez en todas las direcciones. Dañas al jugador.    
 Fuente: Profesor.  
