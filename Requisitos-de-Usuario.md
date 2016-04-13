@@ -162,11 +162,11 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU017-Estado de cansancio</h2>  
 
-Descripción: Luego de correr, se cansa (camina lentamente y no se 
-puede correr hasta que termine cansancio)
-del juego.    
+<h2>RU013-Cheatcodes</h2>  
+
+Descripción: Capacidad para Cheatcodes (ej. cambiar enemigos a zombies,  
+correr indefinidamente, últimas armas, etc)    
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
@@ -175,31 +175,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU018-Estado de cansancio según dificultad</h2>  
+<h2>RU014-Opción ver mapa</h2>  
 
-Descripción: El tiempo del cansancio varia según dificultad.    
-Fuente: Profesor.  
-Prioridad: Crítica.  
-Estabilidad: Intransable.  
-Fecha Actualización: 3/31/2016 13:22:00.  
-Incremento: 0.  
-Tipo: Funcional.   
-Tipo de usuario asociado: Usuario de la aplicación.  
-
-<h2>RU019-Cheatcodes</h2>  
-
-Descripción: Capacidad para Cheatcodes.    
-Fuente: Profesor.  
-Prioridad: Deseable.  
-Estabilidad: Transable.  
-Fecha Actualización: 3/31/2016 13:22:00.  
-Incremento: 0.  
-Tipo: Funcional.   
-Tipo de usuario asociado: Usuario de la aplicación.  
-
-<h2>RU020-Opción ver mapa</h2>  
-
-Descripción: Posibilidad de ver mapa aparte (mediante cheatcode)    
+Descripción: Posibilidad de ver mapa aparte (mediante cheatcode).  
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
