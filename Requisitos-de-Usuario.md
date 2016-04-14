@@ -32,6 +32,7 @@ jugador o monstruo es dañado por este zombie, es envenenado
 Zombie Rojo).  
 - Zombie Negro: Se mueve a la misma velocidad del jugador. Si  
 el jugador o un monstruo es dañado por este zombie, muere.  
+
 Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
