@@ -250,6 +250,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Requisitos de software asociado:  
 [RS24 - Zombies en el mapa](https://github.com/njara/mochadoom/issues/21)  
 [RS25 - Tipos de zombie en el mapa](https://github.com/njara/mochadoom/issues/22)  
+[RS26 - Cheatcode "iseeyou"](https://github.com/njara/mochadoom/issues/23)  
 
 <h2>RU16 - Modo berserk</h2>  
 
