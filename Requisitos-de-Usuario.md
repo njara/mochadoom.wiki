@@ -354,3 +354,4 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS17 - Modo alternativo: BFG 1](https://github.com/njara/mochadoom/issues/26)  
+[RS18 - Modo alternativo: BFG 2](https://github.com/njara/mochadoom/issues/27)  
