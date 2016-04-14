@@ -358,6 +358,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS19 - Modo alternativo: Plasma gun 1](https://github.com/njara/mochadoom/issues/28)  
+[RS28 - Modo alternativo: Plasma gun 2](https://github.com/njara/mochadoom/issues/29)  
 
 <h2>RU24 - Modo alternativo BFG</h2>  
 
