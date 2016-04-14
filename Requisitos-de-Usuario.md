@@ -278,6 +278,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS39 - Disparo alternativo de armas](https://github.com/njara/mochadoom/issues/40)  
+[RS40 - Boton para disparar de forma alternativa](https://github.com/njara/mochadoom/issues/41)
+
 <h2>RU18 - Modo alternativo Fist\Chainsaw</h2>  
 
 Descripción: Golpea a la cabeza. Es más lento pero hace mucho más daño.   
@@ -288,6 +292,10 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
+
+Requisitos de software asociado:  
+[RS37 - Modo alternativo: Fist y Chainsaw 1](https://github.com/njara/mochadoom/issues/38)  
+[RS38 - Modo alternativo: Fist y Chainsaw 2](https://github.com/njara/mochadoom/issues/39)  
 
 <h2>RU19 - Modo alternativo Pistol</h2>  
 
@@ -300,6 +308,10 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+Requisitos de software asociado:  
+[RS35 - Modo alternativo: Pistol 1](https://github.com/njara/mochadoom/issues/36)  
+[RS36 - Modo alternativo: Pistol 2](https://github.com/njara/mochadoom/issues/37)  
 
 <h2>RU20 - Modo alternarivo Shotgun</h2>  
 
@@ -314,6 +326,10 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
+
+Requisitos de software asociado:  
+[RS33 - Modo alternativo: Shotgun 1](https://github.com/njara/mochadoom/issues/34)  
+[RS34 - Modo alternativo: Shotgun 2](https://github.com/njara/mochadoom/issues/35)  
 
 <h2>RU21 - Modo alternativo Machine Gun</h2>  
 
