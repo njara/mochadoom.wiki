@@ -178,6 +178,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS10 - Horde Mode](https://github.com/njara/mochadoom/issues/11)
+[RS11 - Horde Mode Cantidad de Zombies](https://github.com/njara/mochadoom/issues/12)
 
 <h2>RU12 - Aguante del Jugador</h2>  
 
