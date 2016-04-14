@@ -39,6 +39,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS002 - Zombie](https://github.com/njara/mochadoom/issues/3)
+[RS003 - Color Zombie](https://github.com/njara/mochadoom/issues/4)
 
 
 <h2>RU003 - Probabilidad de cada tipo de zombie</h2>  
