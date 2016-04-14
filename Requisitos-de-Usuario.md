@@ -350,4 +350,7 @@ Estabilidad: Intransable.
 Fecha Actualización: 3/31/2016 13:22:00.  
 Incremento: 0.  
 Tipo: Funcional.   
-Tipo de usuario asociado: Usuario de la aplicación.
+Tipo de usuario asociado: Usuario de la aplicación.  
+
+Requisitos de software asociado:  
+[RS17 - Modo alternativo: BFG 1](https://github.com/njara/mochadoom/issues/26)  
