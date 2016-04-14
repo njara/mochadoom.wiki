@@ -13,6 +13,9 @@ Incremento: 0.
 Tipo: Funcional.  
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS001 - Transformación Enemigo Zombie](https://github.com/njara/mochadoom/issues/2)
+
 <h2>RU002 - Tipos Zombie</h2>  
 
 Descripción: Deben haber 4 tipos de zombies:  
