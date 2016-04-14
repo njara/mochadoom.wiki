@@ -16,4 +16,4 @@
 
 - El jugador al arrancar de algunos enemigos y zombies corriendo después de tanto correr el jugador se cansa y comienza a avanzar más lento. El usuario pone un cheatcode y logra correr de nuevo y desde ahora indefinidamente. [RU011](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru011---horde-mode) [RU012](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru012---aguante-del-jugador)
 
-- 
+- En mitad de un nivel el usuario ingresa un cheatcode para poder ver el mapa aparte y otro para ver a loz zombies en mapa y poder ver qué tipo de zombie es. [RU012](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru012---aguante-del-jugador) [RU013](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru013---cheatcodes) [RU014](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru014---chearcode-activar-mapa)
