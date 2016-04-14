@@ -107,6 +107,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS41 - Ataque cuerpo a cuerpo Zombie](https://github.com/njara/mochadoom/issues/42)
+
 <h2>RU07 - Inmunidad Ácido</h2>  
 
 Descripción: El zombie no sufre daño en ríos de ácido.    
