@@ -41,7 +41,7 @@ Tipo: Funcional.
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 Requisitos de software asociado:  
-[RS02 - Zombie](https://github.com/njara/mhttps://github.com/njara/mochadoom/issues/11ochadoom/issues/3)  
+[RS02 - Zombie](https://github.com/njara/mochadoom/issues/3)  
 [RS03 - Color Zombie](https://github.com/njara/mochadoom/issues/4)  
 [RS04 - Rapidez Zombie](https://github.com/njara/mochadoom/issues/5)  
 [RS05 - Envenenamiento](https://github.com/njara/mochadoom/issues/6)
