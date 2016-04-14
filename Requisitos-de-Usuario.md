@@ -107,9 +107,6 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-Requisitos de software asociado:  
-[RS08 - Sistema de Atracción Zombie](https://github.com/njara/mochadoom/issues/9)
-
 <h2>RU07 - Inmunidad Ácido</h2>  
 
 Descripción: El zombie no sufre daño en ríos de ácido.    
@@ -131,6 +128,9 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+Requisitos de software asociado:  
+[RS08 - Sistema de Atracción Zombie](https://github.com/njara/mochadoom/issues/9)
 
 <h2>RU09 - Atraccion Zombie-Jugador y Zombie-Monstruo</h2>  
 
