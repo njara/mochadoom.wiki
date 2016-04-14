@@ -197,6 +197,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS12 - Correr por tiempo limitado](https://github.com/njara/mochadoom/issues/13)   
+[RS13 - Correr varía según dificultad](https://github.com/njara/mochadoom/issues/14)   
 
 <h2>RU13 - Cheatcodes</h2>  
 
