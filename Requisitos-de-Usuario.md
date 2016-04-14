@@ -247,6 +247,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS24 - Zombies en el mapa](https://github.com/njara/mochadoom/issues/21)  
+
 <h2>RU16 - Modo berserk</h2>  
 
 Descripción:  Jugador inmune a daños de los zombies.  
