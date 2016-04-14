@@ -150,6 +150,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS43 - Sistema Atracción Zombie-Jugador](https://github.com/njara/mochadoom/issues/44)  
+
 <h2>RU10 - Número de Zombies</h2>  
 
 Descripción: Al comenzar un nivel, existen zombies por defecto. La cantidad de
