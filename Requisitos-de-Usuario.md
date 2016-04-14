@@ -93,6 +93,9 @@ Incremento: 0.
 Tipo: Restriccion.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS07 - Sprites](https://github.com/njara/mochadoom/issues/7)
+
 <h2>RU06 - Daño del Zombie</h2>  
 
 Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
