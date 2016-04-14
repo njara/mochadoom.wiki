@@ -37,6 +37,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS002 - Zombie](https://github.com/njara/mochadoom/issues/3)
+
+
 <h2>RU003 - Probabilidad de cada tipo de zombie</h2>  
 
 Descripción: La probabilidad de resucitar como un tipo determinado de  
