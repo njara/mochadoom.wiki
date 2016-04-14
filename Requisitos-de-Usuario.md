@@ -94,7 +94,7 @@ Tipo: Restriccion.
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 Requisitos de software asociado:  
-[RS07 - Sprites](https://github.com/njara/mochadoom/issues/7)
+[RS07 - Sprites](https://github.com/njara/mochadoom/issues/8)
 
 <h2>RU06 - Daño del Zombie</h2>  
 
