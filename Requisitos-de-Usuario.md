@@ -234,6 +234,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Requisitos de software asociado:  
 [RS21 - Cambiar tamaño del mapa actual](https://github.com/njara/mochadoom/issues/18)  
 [RS22 - Mostrar mapa en la pantalla](https://github.com/njara/mochadoom/issues/19)  
+[RS23 - Cheatcode "marcopolo"](https://github.com/njara/mochadoom/issues/20)  
 
 <h2>RU15 - Cheatcode: Ver zombies y su tipo en el mapa</h2> 
 
