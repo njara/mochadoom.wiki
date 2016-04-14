@@ -96,7 +96,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Requisitos de software asociado:  
 [RS07 - Sprites](https://github.com/njara/mochadoom/issues/8)
 
-<h2>RU06 - Daño del Zombie</h2>  
+<h2>RU06 - Daño del Zombie</h2>  https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru002-tipos-zombie
 
 Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
 Fuente: Profesor.  
@@ -199,6 +199,7 @@ Requisitos de software asociado:
 [RS12 - Correr por tiempo limitado](https://github.com/njara/mochadoom/issues/13)   
 [RS13 - Correr varía según dificultad](https://github.com/njara/mochadoom/issues/14)   
 [RS14 - Cansancio Jugador](https://github.com/njara/mochadoom/issues/15)  
+[RS15 - Cansancio según dificultad](https://github.com/njara/mochadoom/issues/16)  
 
 <h2>RU13 - Cheatcodes</h2>  
 
