@@ -51,7 +51,7 @@ Requisitos de software asociado:
 Descripción: La probabilidad de resucitar como un tipo determinado de  
 zombie varia de mayor a menor probabilidad en el siguiente   
 orden: verde, rojo, gris y negro.  
-Fuente: Profesor.
+Fuente: Profesor.[RS17 - Modo alternativo: BFG 1](https://github.com/njara/mochadoom/issues/26)  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
@@ -339,6 +339,9 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
+
+Requisitos de software asociado:  
+[RS19 - Modo alternativo: Plasma gun 1](https://github.com/njara/mochadoom/issues/28)  
 
 <h2>RU24 - Modo alternativo BFG</h2>  
 
