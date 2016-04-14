@@ -195,6 +195,8 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS12 - Correr por tiempo limitado](https://github.com/njara/mochadoom/issues/13)   
 
 <h2>RU13 - Cheatcodes</h2>  
 
