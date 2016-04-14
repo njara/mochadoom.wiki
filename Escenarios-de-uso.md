@@ -19,3 +19,5 @@
 - En mitad de un nivel el usuario ingresa un cheatcode para poder ver el mapa aparte y otro para ver a loz zombies en mapa y poder ver qué tipo de zombie es. [Requsitios asociados: RU012](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru012---aguante-del-jugador) [RU013](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru013---cheatcodes) [RU014](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru014---chearcode-activar-mapa)
 
 - En medio de un nivel, el jugador se ve enfrentado a demasiado enemigos y zombies y comienza a arrancar para tratar de perderlos. Corriendo y ya a punto de cansarse encuentra un medikit negro, el cual le otorga el poder de ser inmune a daños y de esta forma logra enfrentarse a todos sus enemigos sin ningún problema. [Requisito asociado: RU016](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru016---modo-berserk)
+
+- Al usar un arma, el usuario puede utilizar un botón para disparar o utilizarla de un modo distinto al normal, es decir, de un modo alternativo. [Requisito asociado:]
