@@ -215,6 +215,8 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS20 - Cheatcodes](https://github.com/njara/mochadoom/issues/17)
 
 <h2>RU14 - Chearcode: Activar mapa</h2>  
 
