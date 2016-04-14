@@ -263,6 +263,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS27 - Modo Berserk](https://github.com/njara/mochadoom/issues/24)  
+
 <h2>RU17 - Uso alternativo en armas</h2>  
 
 Descripción: Las armas deben tener un modo de uso alternativo que se
