@@ -51,7 +51,7 @@ Requisitos de software asociado:
 Descripción: La probabilidad de resucitar como un tipo determinado de  
 zombie varia de mayor a menor probabilidad en el siguiente   
 orden: verde, rojo, gris y negro.  
-Fuente: Profesor.[RS17 - Modo alternativo: BFG 1](https://github.com/njara/mochadoom/issues/26)  
+Fuente: Profesor.  
 Prioridad: Crítica.  
 Estabilidad: Intransable.  
 Fecha Actualización: 3/31/2016 13:22:00.  
@@ -218,7 +218,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 Requisitos de software asociado:  
 [RS20 - Cheatcodes](https://github.com/njara/mochadoom/issues/17)
 
-<h2>RU14 - Chearcode: Activar mapa</h2>  
+<h2>RU14 - Cheatcode: Activar mapa</h2>  
 
 Descripción: Posibilidad de ver mapa permanentemente en algun lugar 
 de la pantalla, ya que por defecto para verlo se debe presionar la tecla 
