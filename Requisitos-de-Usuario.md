@@ -327,6 +327,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
+Requisitos de software asociado:  
+[RS31 - Modo alternativo: Machine Gun 1](https://github.com/njara/mochadoom/issues/32)  
+[RS32 - Modo alternativo: Machine Gun 2](https://github.com/njara/mochadoom/issues/33)  
+
 <h2>RU22 - Modo alternativo Rocket Launcher</h2>  
 
 Descripción: Puede acumular hasta 6 cohetes (manteniendo la tecla de disparo
@@ -338,6 +342,10 @@ Fecha Actualización: 3/31/2016 13:22:00.
 Incremento: 0.  
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
+
+Requisitos de software asociado:  
+[RS29 - Modo alternativo: Rocket Launcher 1](https://github.com/njara/mochadoom/issues/30)  
+[RS30 - Modo alternativo: Rocket Launcher 2](https://github.com/njara/mochadoom/issues/31)  
 
 <h2>RU23 - Modo alternativo Plasma Gun</h2>  
 
