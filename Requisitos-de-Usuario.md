@@ -50,6 +50,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación. 
 
+Requisitos de software asociado:  
+[RS001 - Transformación Enemigo Zombie](https://github.com/njara/mochadoom/issues/2)
+
 <h2>RU004 - Antídoto</h2>  
 
 Descripción: El envenenamiento se cura solo encontrando un medikit, pero no  
