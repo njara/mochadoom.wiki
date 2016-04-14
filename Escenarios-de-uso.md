@@ -20,4 +20,5 @@
 
 - En medio de un nivel, el jugador se ve enfrentado a demasiado enemigos y zombies y comienza a arrancar para tratar de perderlos. Corriendo y ya a punto de cansarse encuentra un medikit negro, el cual le otorga el poder de ser inmune a daños y de esta forma logra enfrentarse a todos sus enemigos sin ningún problema. [Requisito asociado: RU016](https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru016---modo-berserk)
 
-- Al usar un arma, el usuario puede utilizar un botón para disparar o utilizarla de un modo distinto al normal, es decir, de un modo alternativo. [Requisito asociado:]
+- Al usar un arma, el usuario puede utilizar un botón para disparar o utilizarla de un modo distinto al normal, es decir, de un modo alternativo. [Requisito asociado: RU17]
+(https://github.com/njara/mochadoom/wiki/Requisitos-de-Usuario#ru17---uso-alternativo-en-armas)
