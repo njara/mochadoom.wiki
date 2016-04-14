@@ -159,6 +159,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS09 - Zombies por enemigo según nivel](https://github.com/njara/mochadoom/issues/10)
+
 <h2>RU11 - Horde Mode</h2>  
 
 Descripción: Nuevo nivel de dificultad: "Horde Mode". Este modo de juego
