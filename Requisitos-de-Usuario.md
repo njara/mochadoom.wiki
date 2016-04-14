@@ -121,6 +121,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS42 - Inmunidad Ácido](https://github.com/njara/mochadoom/issues/43)  
+
 <h2>RU08 - Ruidos y explosiones</h2>  
 
 Descripción: Los zombies son atraídos por ruidos y explosiones/luces.    
