@@ -1,4 +1,4 @@
-<h2>RU001 - Jugador/Enemigo transformación zombie</h2>  
+<h2>RU01 - Jugador/Enemigo transformación zombie</h2>  
 
 Descripción: El jugador y los monstruos se convierten en zombies 
 trancurrido un tiempo después de morir. El tiempo varía según
@@ -14,9 +14,9 @@ Tipo: Funcional.
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 Requisitos de software asociado:  
-[RS001 - Transformación Enemigo Zombie](https://github.com/njara/mochadoom/issues/2)
+[RS01 - Transformación Enemigo Zombie](https://github.com/njara/mochadoom/issues/2)
 
-<h2>RU002 - Tipos Zombie</h2>  
+<h2>RU02 - Tipos Zombie</h2>  
 
 Descripción: Deben haber 4 tipos de zombies:  
 - Zombie Verde: Se mueve lento (más lento que el jugador). Si el  
@@ -41,12 +41,12 @@ Tipo: Funcional.
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 Requisitos de software asociado:  
-[RS002 - Zombie](https://github.com/njara/mochadoom/issues/3)  
-[RS003 - Color Zombie](https://github.com/njara/mochadoom/issues/4)  
-[RS004 - Rapidez Zombie](https://github.com/njara/mochadoom/issues/5)  
-[RS005 - Envenenamiento](https://github.com/njara/mochadoom/issues/6)
+[RS02 - Zombie](https://github.com/njara/mochadoom/issues/3)  
+[RS03 - Color Zombie](https://github.com/njara/mochadoom/issues/4)  
+[RS04 - Rapidez Zombie](https://github.com/njara/mochadoom/issues/5)  
+[RS05 - Envenenamiento](https://github.com/njara/mochadoom/issues/6)
 
-<h2>RU003 - Probabilidad de cada tipo de zombie</h2>  
+<h2>RU03 - Probabilidad de cada tipo de zombie</h2>  
 
 Descripción: La probabilidad de resucitar como un tipo determinado de  
 zombie varia de mayor a menor probabilidad en el siguiente   
@@ -60,9 +60,9 @@ Tipo: Funcional.
 Tipo de usuario asociado: Usuario de la aplicación. 
 
 Requisitos de software asociado:  
-[RS001 - Transformación Enemigo Zombie](https://github.com/njara/mochadoom/issues/2)
+[RS16 - Probabilidad Color Zombie](https://github.com/njara/mochadoom/issues/25)
 
-<h2>RU004 - Antídoto</h2>  
+<h2>RU04 - Antídoto</h2>  
 
 Descripción: El envenenamiento se cura solo encontrando un medikit, pero no  
 todos los medikits sirven para todos los tipos de envenenamiento.   
@@ -77,7 +77,10 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU005 - Apariencia Zombie</h2>  
+Requisitos de software asociado:  
+[RS06 - Antídoto](https://github.com/njara/mochadoom/issues/7)
+
+<h2>RU05 - Apariencia Zombie</h2>  
 
 Descripción: Los zombies tienen la misma aparencia que el monstruo/jugador  
 original pero su color varía dependiendo el tipo de zombie que sea.  
@@ -90,7 +93,7 @@ Incremento: 0.
 Tipo: Restriccion.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU006 - Daño del Zombie</h2>  
+<h2>RU06 - Daño del Zombie</h2>  
 
 Descripción: El zombie no puede usar armas, sólo hace daño de contacto.    
 Fuente: Profesor.  
@@ -101,7 +104,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU007 - Inmunidad Ácido</h2>  
+<h2>RU07 - Inmunidad Ácido</h2>  
 
 Descripción: El zombie no sufre daño en ríos de ácido.    
 Fuente: Profesor.  
@@ -112,7 +115,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU008 - Ruidos y explosiones</h2>  
+<h2>RU08 - Ruidos y explosiones</h2>  
 
 Descripción: Los zombies son atraídos por ruidos y explosiones/luces.    
 Fuente: Profesor.  
@@ -123,7 +126,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU009 - Atraccion Zombie-Jugador y Zombie-Monstruo</h2>  
+<h2>RU09 - Atraccion Zombie-Jugador y Zombie-Monstruo</h2>  
 
 Descripción: Los zombies son atraídos por el jugador y los monstruos, cuando
 alguno de estos entra en el campo de visión del zombie.  
@@ -135,7 +138,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU010 - Número de Zombies</h2>  
+<h2>RU10 - Número de Zombies</h2>  
 
 Descripción: Al comenzar un nivel, existen zombies por defecto. La cantidad de
 zombies esta determinada de la siguiente manera: se agregan X 
@@ -150,7 +153,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU011 - Horde Mode</h2>  
+<h2>RU11 - Horde Mode</h2>  
 
 Descripción: Nuevo nivel de dificultad: "Horde Mode". Este modo de juego
 tiene la característica de poseer muchos zombies verdes al iniciar el nivel 
@@ -164,7 +167,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU012 - Aguante del Jugador</h2>  
+<h2>RU12 - Aguante del Jugador</h2>  
 
 Descripción: El jugador podrá correr solo por tiempo limitado, luego de ese 
 tiempo se cansa (camina lentamente y no puede correr durante
@@ -180,7 +183,7 @@ Tipo: Funcional.
 Tipo de usuario asociado: Usuario de la aplicación.  
 
 
-<h2>RU013 - Cheatcodes</h2>  
+<h2>RU13 - Cheatcodes</h2>  
 
 Descripción: En el juego existe la capacidad de ingresar Cheatcodes. Se debe 
 implementar nuevos Cheatcodes, tales como cambiar enemigos 
@@ -194,7 +197,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU014 - Chearcode: Activar mapa</h2>  
+<h2>RU14 - Chearcode: Activar mapa</h2>  
 
 Descripción: Posibilidad de ver mapa permanentemente en algun lugar 
 de la pantalla, ya que por defecto para verlo se debe presionar la tecla 
@@ -207,7 +210,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU015 - Cheatcode: Ver zombies y su tipo en el mapa</h2> 
+<h2>RU15 - Cheatcode: Ver zombies y su tipo en el mapa</h2> 
 
 Descripción: Posibilidad de ver zombies y su tipo en mapa.    
 Fuente: Profesor.  
@@ -218,7 +221,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU016 - Modo berserk</h2>  
+<h2>RU16 - Modo berserk</h2>  
 
 Descripción:  Jugador inmune a daños de los zombies.  
 Fuente: Profesor.  
@@ -229,7 +232,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU017 - Uso alternativo en armas</h2>  
+<h2>RU17 - Uso alternativo en armas</h2>  
 
 Descripción: Las armas deben tener un modo de uso alternativo que se
 activa al presionar una tecla específica.  
@@ -241,7 +244,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU018 - Modo alternativo Fist\Chainsaw</h2>  
+<h2>RU18 - Modo alternativo Fist\Chainsaw</h2>  
 
 Descripción: Golpea a la cabeza. Es más lento pero hace mucho más daño.   
 Fuente: Profesor.  
@@ -252,7 +255,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU019 - Modo alternativo Pistol</h2>  
+<h2>RU19 - Modo alternativo Pistol</h2>  
 
 Descripción: Disparar bengalas (flares) que atraen a los zombies. Disparo más 
 lento que la pistola normal.   
@@ -264,7 +267,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU020 - Modo alternarivo Shotgun</h2>  
+<h2>RU20 - Modo alternarivo Shotgun</h2>  
 
 Descripción: Municiones más poderosas con efecto de zona. 
 Recoil (el jugador es empujado hacia atrás por el impacto 
@@ -278,7 +281,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU021 - Modo alternativo Machine Gun</h2>  
+<h2>RU21 - Modo alternativo Machine Gun</h2>  
 
 Descripción: Dispara muy rápido, pero sobrecalienta y después de un tiempo 
 comienza a dañar al jugador.  
@@ -290,7 +293,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU022 - Modo alternativo Rocket Launcher</h2>  
+<h2>RU22 - Modo alternativo Rocket Launcher</h2>  
 
 Descripción: Puede acumular hasta 6 cohetes (manteniendo la tecla de disparo
 alternativo presionada), y una vez que llegue a los 6 o a penas se 
@@ -302,7 +305,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.
 
-<h2>RU023 - Modo alternativo Plasma Gun</h2>  
+<h2>RU23 - Modo alternativo Plasma Gun</h2>  
 
 Descripción: Funciona como un lanzallamas. Los zombies y monstruos tiene una 
 probabilidad de prenderse y recibir daño continuo por el fuego (sprite 
@@ -319,7 +322,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
-<h2>RU024 - Modo alternativo BFG</h2>  
+<h2>RU24 - Modo alternativo BFG</h2>  
 
 Descripción: Dispara todas las municiones de una vez en todas las direcciones
 Daña al jugador.    
