@@ -152,6 +152,7 @@ Tipo de usuario asociado: Usuario de la aplicación.
 
 Requisitos de software asociado:  
 [RS43 - Sistema Atracción Zombie-Jugador](https://github.com/njara/mochadoom/issues/44)  
+[RS44 - Sistema Atracción Zombie-Monstruo](https://github.com/njara/mochadoom/issues/45)  
 
 <h2>RU10 - Número de Zombies</h2>  
 
