@@ -176,6 +176,9 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+Requisitos de software asociado:  
+[RS10 - Horde Mode](https://github.com/njara/mochadoom/issues/11)
+
 <h2>RU12 - Aguante del Jugador</h2>  
 
 Descripción: El jugador podrá correr solo por tiempo limitado, luego de ese 
