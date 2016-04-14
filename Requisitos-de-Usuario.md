@@ -215,6 +215,7 @@ Incremento: 0.
 Tipo: Funcional.   
 Tipo de usuario asociado: Usuario de la aplicación.  
 
+
 <h2>RU14 - Chearcode: Activar mapa</h2>  
 
 Descripción: Posibilidad de ver mapa permanentemente en algun lugar 
