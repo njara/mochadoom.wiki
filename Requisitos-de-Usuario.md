@@ -1,4 +1,4 @@
-<h2>RU001 - Jugador y Enemigo Resucitan</h2>  
+<h2>RU001 - Jugador/Enemigo transformación zombie</h2>  
 
 Descripción: El jugador y los monstruos se convierten en zombies 
 trancurrido un tiempo después de morir. El tiempo varía según
