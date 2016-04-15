@@ -5,5 +5,5 @@
  ![Grupo Jugador](http://njara.cl/doom/EquipoJugador.png)
 
 ## Planificación Grupo Armas
- ![Grupo Armas](http://njara.cl/doom/EquipoArmas.png)
+ ![Grupo Armas](http://njara.cl/doom/EquipoArma2s.png)
 
