@@ -9,3 +9,5 @@ pareciera que en la carpeta "doom" está la mayor parte de las clases relacionad
 * doom -> weapontype_t.java
 
 * doom -> items.java
+
+Se detecto en el código, que el click Secundario es el numero 3. Clase (MochaEvents.java)
