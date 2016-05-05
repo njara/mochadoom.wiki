@@ -8,6 +8,7 @@ Primero importar el proyecto en eclipse:
 - Luego, presionamos Next otra vez.
 - Tras la descarga de los archivos, se debe seleccionar la opción "Import as general project" y presionamos Next.
 - Luego dejamos el nombre por default "mochadoom" y presionamos Finish.
+- Para que eclipse lo considere como projecto java, hacer click derecho al proyecto, Configure > Convert to Maven project.
 - Congratulations ya importaste el proyecto desde GitHub.
 
 Luego de clonar el proyecto desde GitHub, veremos los pasos para compilarlo y ejecutarlo.
