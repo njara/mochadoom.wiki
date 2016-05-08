@@ -48,8 +48,8 @@
     * Archivo: info.java
     * linea 146
     * Code.110 Se agregan los state para el modo de disparo de ejemplo
-    TenerCuidado con este ultimo code.110 ya que es necesario fijarse en la pila de ejecución de cada disparo  y
-    agregar en a ultima el disparo secundario nuevo, para así reutilizar el reload y animación de cada arma!
+
+### TenerCuidado con este ultimo code.110 ya que es necesario fijarse en la pila de ejecución de cada disparo y agregar en a ultima el disparo secundario nuevo, para así reutilizar el reload y animación de cada arma!
 
 Agradecimientos a Matias, por implementar el primer disparo secundario.
 Saludos
