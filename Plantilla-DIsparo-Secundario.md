@@ -1,8 +1,8 @@
-`
+''
 * net/sourcegorge/mochadoom/gamelogic/Actions.java
 * linea 1263
 * Code.101 Metodos de nuevos disparos
-`
+
 net.sourceforge.mochadoom.doom;
 ARCHIVO: items.java
 linea 61 y linea 80 se cambio el disparo
