@@ -1,5 +1,6 @@
 
-    * net/sourcegorge/mochadoom/gamelogic/Actions.java
+    * net.sourcegorge.mochadoom-gamelogic;
+    * ARCHIVO: Actions.java
     * linea 1263
     * Code.101 Métodos de nuevos disparos
 
